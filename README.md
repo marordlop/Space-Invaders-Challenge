@@ -1,4 +1,3 @@
-https://github.com/user-attachments/assets/510b9279-eed7-4798-9d36-ac0b0f873027
 # Space Invaders Challenge (Pygame + Kenney)
 
 Juego de dos jugadores convertido en un **shooter espacial** con los gráficos y sonidos del pack **Kenney Space Shooter Remastered**: las naves disparan, los meteoritos giran y se parten, hay naves enemigas que disparan, el fondo se mueve y hay **4 niveles** que se desbloquean uno a uno.
@@ -180,3 +179,7 @@ Para volver a bloquear los niveles basta con borrar `progreso.txt`.
 | 10. Vidas | 3 vidas con iconos de Kenney, 2 s de invulnerabilidad con parpadeo y grietas en la nave según las vidas perdidas |
 | 11. Power-ups | Velocidad (rayo azul), vida (píldora roja) y escudo (burbuja de Kenney alrededor de la nave) |
 | 12. Guardar récords | Al terminar (Game Over o nivel completado) se pide el nombre y se guarda como `nombre,puntuacion` en `scores.txt` |
+
+## Créditos
+
+Gráficos, sonidos y fuente: **Space Shooter Remastered** de [Kenney](https://kenney.nl) (licencia CC0, ver `assets/LICENSE-kenney.txt`).
