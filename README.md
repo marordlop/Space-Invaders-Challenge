@@ -1,3 +1,8 @@
+
+
+https://github.com/user-attachments/assets/e4a2b455-95a6-49fc-a95d-e3159de0131d
+
+
 # Space Invaders Challenge (Pygame + Kenney)
 
 Juego de dos jugadores convertido en un **shooter espacial** con los gráficos y sonidos del pack **Kenney Space Shooter Remastered**: las naves disparan, los meteoritos giran y se parten, hay naves enemigas que disparan, el fondo se mueve y hay **4 niveles** que se desbloquean uno a uno.
