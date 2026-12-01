@@ -180,6 +180,6 @@ Para volver a bloquear los niveles basta con borrar `progreso.txt`.
 | 11. Power-ups | Velocidad (rayo azul), vida (píldora roja) y escudo (burbuja de Kenney alrededor de la nave) |
 | 12. Guardar récords | Al terminar (Game Over o nivel completado) se pide el nombre y se guarda como `nombre,puntuacion` en `scores.txt` |
 
-## Créditos
+https://github.com/user-attachments/assets/510b9279-eed7-4798-9d36-ac0b0f873027
 
-Gráficos, sonidos y fuente: **Space Shooter Remastered** de [Kenney](https://kenney.nl) (licencia CC0, ver `assets/LICENSE-kenney.txt`).
+
